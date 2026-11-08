@@ -2,8 +2,4 @@
 Environment Icons v{ModVersion} has been published to {tMLBuildPurpose} tML v{tMLVersion}.
 Learn more at the [url={ModHomepage}]homepage[/url]
 
-Support added for:
-- Verdant
-- The Depths
-- Arbour
-- The Confection REBAKED
+Fixed an issue where The Depths and Thorium mods could not load together due to an internal name clash

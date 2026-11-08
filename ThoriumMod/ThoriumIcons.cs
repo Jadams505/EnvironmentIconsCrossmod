@@ -14,7 +14,7 @@ public static class ThoriumInfo
 }
 
 [JITWhenModsEnabled(ThoriumInfo.ModName)]
-public class DepthsBiome_EnvironmentIcon : ModBiomeEnvironmentIcon
+public class ThoriumDepthsBiome_EnvironmentIcon : ModBiomeEnvironmentIcon
 {
 	public const string BiomeName = "DepthsBiome";
 	protected override ModBiome Biome => ModContent.Find<ModBiome>(ThoriumInfo.ModName, BiomeName);
@@ -29,7 +29,7 @@ public class DepthsBiome_EnvironmentIcon : ModBiomeEnvironmentIcon
 
 		if (!ModContent.TryFind<ModBiome>(ThoriumInfo.ModName, BiomeName, out _))
 		{
-			EnvironmentIconsCrossmod.LogMissingBiome(ThoriumInfo.ModName, BiomeName, nameof(DepthsBiome_EnvironmentIcon));
+			EnvironmentIconsCrossmod.LogMissingBiome(ThoriumInfo.ModName, BiomeName, nameof(ThoriumDepthsBiome_EnvironmentIcon));
 			return false;
 		}
 

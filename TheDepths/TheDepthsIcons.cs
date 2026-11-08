@@ -15,7 +15,7 @@ public static class TheDepthsIcons
 }
 
 [JITWhenModsEnabled(TheDepthsIcons.ModName)]
-public class DepthsBiome_EnvironmentIcon : ModBiomeEnvironmentIcon
+public class TheDepthsDepthsBiome_EnvironmentIcon : ModBiomeEnvironmentIcon
 {
 	public const string BiomeName = "DepthsBiome";
 	protected override ModBiome Biome => ModContent.Find<ModBiome>(TheDepthsIcons.ModName, BiomeName);
