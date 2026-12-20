@@ -65,6 +65,12 @@ Conditions: {
 		WastelandDesertBiome: In a Desert Wasteland biome
 		WastelandPurityBiome: In a Wasteland biome
 		WastelandSnowBiome: In a Snow Wasteland biome
+		InnerSewerBiome: In an Magmaways biome
+		RuinedKingdomBiome: In a Ruined Kingdom biome
+		SlayerShipBiome: In a Slayer Ship structure
+		SpaceBiome: In a Deep Space biome
+		SpiritRealmBiome: In a Spirit Realm biome
+		TemplarCampBiome: In a Templar Camp structure
 	}
 
 	Origins: {

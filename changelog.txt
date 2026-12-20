@@ -2,4 +2,4 @@
 Environment Icons v{ModVersion} has been published to {tMLBuildPurpose} tML v{tMLVersion}.
 Learn more at the [url={ModHomepage}]homepage[/url]
 
-Fixed an issue where The Depths and Thorium mods could not load together due to an internal name clash
+- Updated Mod of Redemption content to v0.8

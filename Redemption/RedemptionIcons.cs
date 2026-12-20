@@ -67,6 +67,30 @@ public class FowlMorningBiome_EnvironmentIcon : ModBiomeEnvironmentIcon
 }
 
 [JITWhenModsEnabled(RedemptionInfo.ModName)]
+public class InnerSewerBiome_EnvironmentIcon : ModBiomeEnvironmentIcon
+{
+	public const string BiomeName = "InnerSewerBiome";
+	protected override ModBiome Biome => ModContent.Find<ModBiome>(RedemptionInfo.ModName, BiomeName);
+
+	public override Condition Applies() => new Condition($"{RedemptionInfo.ConditionPath}.{BiomeName}",
+		IsBiomeActive);
+
+	public override bool IsLoadingEnabled(Mod mod)
+	{
+		if (!RedemptionInfo.Enabled)
+			return false;
+
+		if (!ModContent.TryFind<ModBiome>(RedemptionInfo.ModName, BiomeName, out _))
+		{
+			EnvironmentIconsCrossmod.LogMissingBiome(RedemptionInfo.ModName, BiomeName, nameof(InnerSewerBiome_EnvironmentIcon));
+			return false;
+		}
+
+		return true;
+	}
+}
+
+[JITWhenModsEnabled(RedemptionInfo.ModName)]
 public class LabBiome_EnvironmentIcon : ModBiomeEnvironmentIcon
 {
 	public const string BiomeName = "LabBiome";
@@ -91,6 +115,54 @@ public class LabBiome_EnvironmentIcon : ModBiomeEnvironmentIcon
 }
 
 [JITWhenModsEnabled(RedemptionInfo.ModName)]
+public class RuinedKingdomBiome_EnvironmentIcon : ModBiomeEnvironmentIcon
+{
+	public const string BiomeName = "RuinedKingdomBiome";
+	protected override ModBiome Biome => ModContent.Find<ModBiome>(RedemptionInfo.ModName, BiomeName);
+
+	public override Condition Applies() => new Condition($"{RedemptionInfo.ConditionPath}.{BiomeName}",
+		IsBiomeActive);
+
+	public override bool IsLoadingEnabled(Mod mod)
+	{
+		if (!RedemptionInfo.Enabled)
+			return false;
+
+		if (!ModContent.TryFind<ModBiome>(RedemptionInfo.ModName, BiomeName, out _))
+		{
+			EnvironmentIconsCrossmod.LogMissingBiome(RedemptionInfo.ModName, BiomeName, nameof(RuinedKingdomBiome_EnvironmentIcon));
+			return false;
+		}
+
+		return true;
+	}
+}
+
+[JITWhenModsEnabled(RedemptionInfo.ModName)]
+public class SlayerShipBiome_EnvironmentIcon : ModBiomeEnvironmentIcon
+{
+	public const string BiomeName = "SlayerShipBiome";
+	protected override ModBiome Biome => ModContent.Find<ModBiome>(RedemptionInfo.ModName, BiomeName);
+
+	public override Condition Applies() => new Condition($"{RedemptionInfo.ConditionPath}.{BiomeName}",
+		IsBiomeActive);
+
+	public override bool IsLoadingEnabled(Mod mod)
+	{
+		if (!RedemptionInfo.Enabled)
+			return false;
+
+		if (!ModContent.TryFind<ModBiome>(RedemptionInfo.ModName, BiomeName, out _))
+		{
+			EnvironmentIconsCrossmod.LogMissingBiome(RedemptionInfo.ModName, BiomeName, nameof(SlayerShipBiome_EnvironmentIcon));
+			return false;
+		}
+
+		return true;
+	}
+}
+
+[JITWhenModsEnabled(RedemptionInfo.ModName)]
 public class SoullessBiome_EnvironmentIcon : ModBiomeEnvironmentIcon
 {
 	public const string BiomeName = "SoullessBiome";
@@ -107,6 +179,78 @@ public class SoullessBiome_EnvironmentIcon : ModBiomeEnvironmentIcon
 		if (!ModContent.TryFind<ModBiome>(RedemptionInfo.ModName, BiomeName, out _))
 		{
 			EnvironmentIconsCrossmod.LogMissingBiome(RedemptionInfo.ModName, BiomeName, nameof(SoullessBiome_EnvironmentIcon));
+			return false;
+		}
+
+		return true;
+	}
+}
+
+[JITWhenModsEnabled(RedemptionInfo.ModName)]
+public class SpaceBiome_Redemption_EnvironmentIcon : ModBiomeEnvironmentIcon
+{
+	public const string BiomeName = "SpaceBiome";
+	protected override ModBiome Biome => ModContent.Find<ModBiome>(RedemptionInfo.ModName, BiomeName);
+
+	public override Condition Applies() => new Condition($"{RedemptionInfo.ConditionPath}.{BiomeName}",
+		IsBiomeActive);
+
+	public override bool IsLoadingEnabled(Mod mod)
+	{
+		if (!RedemptionInfo.Enabled)
+			return false;
+
+		if (!ModContent.TryFind<ModBiome>(RedemptionInfo.ModName, BiomeName, out _))
+		{
+			EnvironmentIconsCrossmod.LogMissingBiome(RedemptionInfo.ModName, BiomeName, nameof(SpaceBiome_Redemption_EnvironmentIcon));
+			return false;
+		}
+
+		return true;
+	}
+}
+
+[JITWhenModsEnabled(RedemptionInfo.ModName)]
+public class SpiritRealmBiome_Redemption_EnvironmentIcon : ModBiomeEnvironmentIcon
+{
+	public const string BiomeName = "SpiritRealmBiome";
+	protected override ModBiome Biome => ModContent.Find<ModBiome>(RedemptionInfo.ModName, BiomeName);
+
+	public override Condition Applies() => new Condition($"{RedemptionInfo.ConditionPath}.{BiomeName}",
+		IsBiomeActive);
+
+	public override bool IsLoadingEnabled(Mod mod)
+	{
+		if (!RedemptionInfo.Enabled)
+			return false;
+
+		if (!ModContent.TryFind<ModBiome>(RedemptionInfo.ModName, BiomeName, out _))
+		{
+			EnvironmentIconsCrossmod.LogMissingBiome(RedemptionInfo.ModName, BiomeName, nameof(SpiritRealmBiome_Redemption_EnvironmentIcon));
+			return false;
+		}
+
+		return true;
+	}
+}
+
+[JITWhenModsEnabled(RedemptionInfo.ModName)]
+public class TemplarCampBiome_Redemption_EnvironmentIcon : ModBiomeEnvironmentIcon
+{
+	public const string BiomeName = "TemplarCampBiome";
+	protected override ModBiome Biome => ModContent.Find<ModBiome>(RedemptionInfo.ModName, BiomeName);
+
+	public override Condition Applies() => new Condition($"{RedemptionInfo.ConditionPath}.{BiomeName}",
+		IsBiomeActive);
+
+	public override bool IsLoadingEnabled(Mod mod)
+	{
+		if (!RedemptionInfo.Enabled)
+			return false;
+
+		if (!ModContent.TryFind<ModBiome>(RedemptionInfo.ModName, BiomeName, out _))
+		{
+			EnvironmentIconsCrossmod.LogMissingBiome(RedemptionInfo.ModName, BiomeName, nameof(TemplarCampBiome_Redemption_EnvironmentIcon));
 			return false;
 		}
 
